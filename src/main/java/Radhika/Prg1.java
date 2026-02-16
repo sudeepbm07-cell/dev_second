@@ -1,0 +1,16 @@
+package Radhika;
+
+public class Prg1 {
+
+    public static String Display(int m) {
+        if (m < 0 || m > 100)
+            return "Invalid";
+        else if (m < 40)
+            return "Fail";
+        else
+            return "Pass";
+    }
+
+    public static void main(String[] args) {
+    }
+}
